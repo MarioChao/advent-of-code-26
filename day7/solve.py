@@ -1,4 +1,5 @@
 # new solution using SymPy
+# `pip install sympy`
 
 import sympy
 import re
