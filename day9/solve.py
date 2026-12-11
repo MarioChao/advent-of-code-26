@@ -214,7 +214,7 @@ def get_other_chain_endpoint_from(board: list[list[str]], x: int, y: int):
     # Return endpoint
     return (cx, cy)
 
-## Function to partially repair a deduced board for one iteration
+# Function to partially repair a deduced board for one iteration
 def get_repaired_board_after_one_iteration(board: list[list[str]]):
     # Get board info
     rows = len(board)
@@ -272,7 +272,7 @@ def get_repaired_board_after_one_iteration(board: list[list[str]]):
     # Return result
     return result
 
-## Function to repair a deduced board to form a single closed loop
+# Function to repair a deduced board to form a single closed loop
 def get_repaired_board(board: list[list[str]]):
     # Repair until no more change in number of damaged traces
     result = None
