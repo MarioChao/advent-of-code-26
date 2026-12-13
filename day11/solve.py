@@ -1,5 +1,4 @@
 import re
-import tqdm
 
 input_str = open("day11/input", "r").read()
 

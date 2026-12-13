@@ -1,7 +1,6 @@
 import itertools
 import re
 
-# input_str = input("Paste input: ")
 input_str = open("day5/input", "r").read()
 
 ## Part 1

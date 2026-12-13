@@ -1,4 +1,3 @@
-# input_str = input("Paste input: ")
 input_str = open("day4/input", "r").read()
 
 ## Part 1

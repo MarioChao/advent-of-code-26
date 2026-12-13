@@ -1,6 +1,5 @@
 import re
 
-# input_str = input("Paste input: ")
 input_str = open("day8/input", "r").read()
 
 ## Part 1

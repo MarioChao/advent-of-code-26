@@ -1,7 +1,8 @@
-# input_str = input("Paste input: ")
 input_str = open("day1/input", "r").read()
 
 ## Part 1
+
+# Convert input to array
 arr = [int(x) for x in input_str.split()]
 
 # Get frequency of each number
